@@ -1,0 +1,17 @@
+# Global Ignores
+node_modules/
+dist/
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Client specific ignores
+/client/node_modules/
+/client/dist/
+
+# Server specific ignores
+/server/node_modules/
+
+/infra/.terraform/
+/infra/terraform.tfstate
+/infra/terraform.tfstate.backup
